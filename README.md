@@ -21,7 +21,7 @@ AI-driven vendor intelligence&nbsp; &middot; &nbsp;Trade-finance APIs&nbsp; &mid
 
 ![Microservices](https://img.shields.io/badge/60+-Microservices-16204D?style=flat-square)
 ![Products](https://img.shields.io/badge/15+-Live_products-16204D?style=flat-square)
-![Domains](https://img.shields.io/badge/17-Domains-16204D?style=flat-square)
+![Domains](https://img.shields.io/badge/6-Bounded--context_domains-16204D?style=flat-square)
 ![CIN](https://img.shields.io/badge/CIN-U43121OD2025PTC048479-16204D?style=flat-square)
 
 </div>
